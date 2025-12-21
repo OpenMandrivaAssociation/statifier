@@ -10,6 +10,7 @@ Summary:	Convert elf dynamic linked exe to "pseudo-static"
 Source:		http://prdownloads.sourceforge.net/statifier/%{name}-%{version}.tar.gz
 Url:		https://%{name}.sourceforge.net	
 ExclusiveArch:	%ix86 alpha x86_64
+BuildRequires:	make
 BuildRequires:  glibc-static-devel
 Requires:      coreutils
 Requires:      gawk
