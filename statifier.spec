@@ -3,12 +3,12 @@
 
 Name:		statifier
 Version:	%{version}
-Release:	1
+Release:	3
 License:	GPLv2
 Group:		Development/Other
 Summary:	Convert elf dynamic linked exe to "pseudo-static"
 Source:		http://prdownloads.sourceforge.net/statifier/%{name}-%{version}.tar.gz
-Url:		https://%{name}.sourceforge.net	
+Url:		https://statifier.sourceforge.net/
 ExclusiveArch:	%ix86 alpha x86_64
 BuildRequires:	make
 BuildRequires:  glibc-static-devel
